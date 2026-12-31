@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>خطة الضامة</title>
+<meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="الضامة"><meta name="theme-color" content="#0a5bd3">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1320);--ink:light-dark(#101828,#f1f5fb);--dim:light-dark(#566176,#a5b1c6);--band:light-dark(#0a5bd3,#0b48a6);--ice:light-dark(#e4f0ff,#172338);--line:light-dark(#d3deed,#2b3a54);--blue:light-dark(#0a5bd3,#7db4ff);--hot:light-dark(#c93f18,#ff9270);--hotbg:light-dark(#ffece5,#3a1c14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+button,textarea{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer;min-height:44px}h1,h2,h3,p{margin:0}h2{font-size:20px;line-height:1.3}
+.w{max-width:600px;margin:auto;padding-inline:16px}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.d{color:var(--dim);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--band);color:#fff;padding:calc(14px + env(safe-area-inset-top,0px)) 0 20px}header :focus-visible{outline-color:#fff}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px}.top button{width:44px;font-size:22px;border-radius:12px;background:#ffffff26}.top button:disabled{opacity:.3}.top p{text-align:center;font-weight:700}
+.big{display:grid;grid-template-columns:1fr 104px;align-items:center;gap:12px;margin:14px 0}.big h1{font-size:36px;line-height:1.1;font-weight:800}.big p{margin-top:6px;font-size:16px}
+.ring{position:relative;width:104px;height:104px}.ring svg{width:100%;height:100%;transform:rotate(-90deg)}.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:24px;font-weight:800}
+.bars{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;direction:rtl}.bars i{height:26px;border-radius:5px;background:#ffffff2e;display:flex;align-items:flex-end;overflow:hidden}.bars i::after{content:"";width:100%;height:var(--h);background:#fff}.bars .on{outline:2px solid #fff;outline-offset:2px}
+.back{margin-top:14px;padding:0 16px;border-radius:12px;background:#fff;color:#0a4bb0;font-weight:700}
+main section{padding-top:26px}
+.q{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.q button{border:2px solid var(--line);border-radius:14px;padding:10px 8px;font-weight:700;line-height:1.3}.q [aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}
+.msg{margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--ice)}.msg.hot{background:var(--hotbg);color:var(--hot);font-weight:700}
+.t{border-bottom:1px solid var(--line);padding:12px 0}.row{display:flex;align-items:center;gap:12px}.row>div:first-child{flex:1}.row b{font-size:17px;line-height:1.35;display:block}.t.ok b{color:var(--dim);text-decoration:line-through}
+.ck{display:flex;gap:6px;flex:none}.ck button{width:44px;height:44px;border:2.5px solid var(--blue);border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;color:var(--blue)}.ck [aria-pressed=true]{background:var(--band);border-color:var(--band);color:#fff}.ck button:disabled{opacity:.35;cursor:default}
+.act{color:var(--blue);font-weight:700;padding:0;text-align:start}.demo{background:var(--ice);border-radius:14px;margin-top:8px;display:grid;justify-items:center;padding:8px}.demo svg{width:min(100%,300px)}
+ul{margin:10px 0 0;padding-inline-start:20px}li{margin:4px 0}details{border-top:1px solid var(--line);margin-top:26px}summary{font-weight:700;font-size:17px;padding:12px 0;min-height:44px;cursor:pointer}
+textarea{width:100%;min-height:88px;margin-top:10px;font-size:16px;padding:12px;border:2px solid var(--line);border-radius:14px;background:var(--bg);display:block}
+#tm{position:fixed;inset:auto 0 0;background:var(--band);color:#fff;padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));z-index:5}#tm .w{display:flex;align-items:center;gap:12px}#tm b{font-size:28px;font-weight:800;min-width:84px}#tm span{flex:1}#tm button{background:#ffffff2e;border-radius:12px;padding:0 16px;font-weight:700}[hidden]{display:none!important}
+#sv{padding:24px 0 110px;font-size:14px}
+</style>
+<header><div class="w" id="hd"></div></header>
+<main class="w"><div id="ask"></div><div id="list"></div>
+<section id="doc"><div class="t" style="border:0;padding:0"><div class="row"><div><b id="dt">كشف عظام أو علاج طبيعي</b><p class="d">احجزه في أول أسبوع. كلامه يمشي قبل الخطة دي.</p></div><div class="ck"><button type="button" id="seen" aria-label="كشفت"></button></div></div></div>
+<label class="d" for="note">الدكتور قال إيه؟</label><textarea id="note" maxlength="1500" placeholder="الدرجة، والممنوع، وترجع إمتى"></textarea></section>
+<div id="end"></div>
+<details><summary>تكشف في نفس اليوم لو</summary><ul><li>بتعرج، أو مش قادر تحمّل على رجلك.</li><li>ظهرت كدمة أو ورم أو حفرة في العضلة.</li><li>فيه تنميل، أو الوجع بيزيد يوم عن يوم.</li><li>فيه بروز عند ثنية الفخد، أو وجع مع الكحة.</li><li><b>وجع مفاجئ في الخصية: طوارئ فورًا.</b></li></ul></details>
+<details style="margin-top:0"><summary>قواعد الأسبوعين</summary><ul><li>مفيش كورة ولا جري ولا تمارين رجل بأوزان.</li><li>بلاش إطالة للضامة، ولا مساج عليها.</li><li>الحركة المفروض ماتوجعش. لو الوجع وصل 3 من 10، قلّل أو وقّف.</li><li>لو بتاخد مسكن، ماتزوّدش التمارين، لأنه بيخبي الوجع.</li><li>التلج دايمًا بقماشة، 15 دقيقة.</li></ul><label class="d" for="st" style="display:block;margin-top:14px">يوم الإصابة</label><input type="date" id="st" style="font:inherit;color:inherit;font-size:16px;min-height:48px;width:100%;padding:0 12px;border:2px solid var(--line);border-radius:14px;background:var(--bg)"><p class="d" style="margin-top:12px">الخطة مبنية على إرشادات NHS لشد الضامة ودراسة Serner وزملائه (2020) عن تأهيلها. دي خطة عامة، مش بديل عن الكشف.</p></details>
+<p class="d" id="sv" role="status"></p></main>
+<div id="tm" hidden><div class="w"><b id="tl" dir="ltr"></b><span id="tx"></span><button type="button" id="tc">وقّف</button></div></div>
+<script>
+{
+const $=i=>document.getElementById(i),LAST=14;let START;const setStart=()=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(S.state.main?.start||'');if(m)START=[+m[1],m[2]-1,+m[3]];else{const n=new Date(Date.now()-6*36e5);START=[n.getFullYear(),n.getMonth(),n.getDate()]}};
+const key=n=>{const d=new Date(START[0],START[1],START[2]+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+// اليوم بيبدأ 6 الصبح، عشان السهر يتحسب على اليوم اللي قبله
+const today=()=>{const n=new Date(Date.now()-6*36e5);return Math.max(0,Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(...START))/864e5))};
+const nice=n=>new Date(START[0],START[1],START[2]+n).toLocaleDateString('ar-EG-u-nu-latn',{weekday:'long',day:'numeric',month:'long'});
+let S={days:{},state:{}},dirty={},db=null,ready=false,cur=0,open=null,raf=0;
+const LS='dama-1';try{const o=JSON.parse(localStorage.getItem(LS));if(o&&o.S)S={days:o.S.days||{},state:o.S.state||{}},dirty=o.dirty||{}}catch{}
+setStart();cur=today();const keep=()=>{try{localStorage.setItem(LS,JSON.stringify({S,dirty}))}catch{}};
+const day=n=>S.days[key(n)]||{},M0=()=>S.state.main||{};
+
+// ---- الخطة ----
+const F={
+ice:['تلج على جوه الفخد','15 دقيقة وبقماشة، وبين كل مرة ساعتين.','ice'],up:['ارفع رجلك على مخدة','كل ما تقعد أو تنام.'],pil:['نام ومخدة بين ركبتيك','8 ساعات لو تقدر.'],
+wrap:['رباط أو شورت ضاغط','بالنهار بس، ومن غير تنميل.'],ankle:['حرّك مشط رجلك','20 مرة لفوق ولتحت.','ankle'],heel:['اسحب كعبك وافرده','10 مرات براحة، في حدود اللي مايوجعش.','heel'],
+walk1:['مشي 5 دقايق','خطوة قصيرة. لو نغزت، وقف.','walk'],walk2:['مشي 10 دقايق','براحة، على أرض مستوية.','walk'],walk3:['مشي 20 دقيقة','سرعتك العادية.','walk'],
+sq1:['اضغط المخدة خفيف','5 مرات، كل مرة 10 ثواني، بربع قوتك.','sq'],sq2:['اضغط المخدة أقوى','5 مرات، كل مرة 10 ثواني. ابدأ بنص قوتك وزوّد لو مفيش وجع.','sq'],
+br:['ارفع وسطك','8 مرات، وثبّت فوق 3 ثواني.','br'],side:['رجلك لبرة وارجع','10 لكل رجل، حركة صغيرة واسند على الحيطة.','side'],hs:['نص سكوات من غير وزن','8 مرات، ورجلك بعرض كتافك.','hs'],bal:['اقف على رجل واحدة','30 ثانية لكل رجل، جنب الحيطة.','bal'],
+gym:['تمرين الجزء اللي فوق','وانت قاعد بس. اعمله لو المشي من غير وجع.'],food:['بروتين في الوجبة','وعوّض لو فوّت وجبة.'],din:['اتعشى بروتين واشرب مية','فراخ أو بيض أو تونة أو زبادي.'],cre:['الكرياتين','سكوب واحد.']};
+const PH=['الليلة','هدّي الوجع','ابدأ الحركة','رجّع القوة'];
+const planned=n=>n==0?0:n<=3?1:n<=7?2:3;
+const cap=p=>p>=2?1:p==1?2:3;
+const phase=n=>{if(!n)return 0;let p=day(n).pain;if(p==null)for(let i=n-1;i>0&&i>=n-3;i--)if(day(i).pain!=null){p=day(i).pain;break}return Math.min(planned(n),p==null?3:cap(p))};
+const tasks=n=>{const p=phase(n),l=[];const a=(g,id,c=1)=>l.push({g,id,c});
+if(p==0){a('دلوقتي','din');a('دلوقتي','ice');a('دلوقتي','up');a('وانت نايم','pil');return l}
+if(p==1){a('للضامة','ice',n<=2?3:2);a('للضامة','wrap');a('للضامة','up');a('حركة خفيفة','ankle',2);if(n>=2){a('حركة خفيفة','heel',2);a('حركة خفيفة','walk1',2)}}
+if(p==2){a('التمارين','walk2',2);a('التمارين','heel',2);a('التمارين','sq1',2);if(n>=6)a('التمارين','br',2);if(n==5||n==7||n>7&&n%2)a('التمارين','gym')}
+if(p==3){a('التمارين','walk3');a('التمارين','sq2',2);a('التمارين','br',2);a('التمارين','side',2);a('التمارين','hs',2);a('التمارين','bal');if(n%2)a('التمارين','gym')}
+a('أكل ونوم','food',3);a('أكل ونوم','cre');a('أكل ونوم','pil');return l};
+const prog=n=>{const t=day(n).t||{};let a=0,b=0;for(const x of tasks(n)){b+=x.c;a+=Math.min(x.c,t[x.id]||0)}return[a,b]};
+
+// ---- الحفظ ----
+const stat=t=>$('sv').textContent=t,chain={};
+const push=(c,id)=>{const p=c+'/'+id;if(!ready){stat('محفوظ على الجهاز ده.');return}
+ chain[p]=(chain[p]||Promise.resolve()).then(()=>{const v=S[c][id],j=JSON.stringify(v);return db.doc(p).set(JSON.parse(j)).then(()=>{if(JSON.stringify(S[c][id])==j){delete dirty[p];keep()}stat('محفوظ.')})}).catch(()=>stat('محفوظ على الجهاز ده، وهيتزامن لما النت يرجع.'))};
+const save=(c,id,v)=>{if(!S.state.main?.start){S.state.main={...S.state.main,start:key(0)};dirty['state/main']=1;if(c=='state')v={...v,start:key(0)};else push('state','main')}S[c][id]=v;dirty[c+'/'+id]=1;keep();push(c,id)};
+const got={};const take=(c,s)=>{if(s.metadata?.fromCache)return;s.docs.forEach(d=>{const p=c+'/'+d.id,r=JSON.parse(JSON.stringify(d.data()||{}));
+ if(!dirty[p])S[c][d.id]=r;else if(!got[c]){const l=S[c][d.id]||{};S[c][d.id]=c=='days'?{...r,...l,t:Object.fromEntries([...new Set([...Object.keys(r.t||{}),...Object.keys(l.t||{})])].map(k=>[k,Math.max((r.t||{})[k]||0,(l.t||{})[k]||0)]))}:{...r,...l}}});
+ got[c]=1;const o=''+START;setStart();if(o!=''+START)cur=today();keep();if(got.days&&got.state&&!ready){ready=true;stat('محفوظ.');Object.keys(dirty).forEach(p=>push(...p.split('/')))}draw()};
+
+// ---- الرسم المتحرك ----
+const K='#E8B896',D='#A8714E',T='#8792A6',B='#378ADD',PI=Math.PI,sin=Math.sin,cos=Math.cos;
+const l=(p,w,c,o=1)=>`<polyline points="${p.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${o}"/>`;
+const hd=(x,y)=>`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10" fill="${K}" stroke="${D}"/>`,fl=()=>l([[8,134],[167,134]],4,T),bed=`<rect x="8" y="126" width="160" height="6" rx="3" fill="${T}"/>`,wall=`<rect x="146" y="14" width="9" height="118" fill="${T}" opacity=".5"/>`;
+const tx=(x,y,s)=>`<text x="${x}" y="${y}" text-anchor="middle" style="font-size:18px;font-weight:700;fill:var(--ink)">${s}</text>`;
+const ik=(h,f,a,b)=>{const x=f[0]-h[0],y=f[1]-h[1],d=Math.min(Math.hypot(x,y),a+b-.1),t=Math.atan2(y,x),A=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d))));return[h[0]+a*cos(t-A),h[1]+a*sin(t-A)]};
+const ez=x=>(1-cos(PI*Math.max(0,Math.min(1,x))))/2,wv=u=>(1-cos(2*PI*u))/2,holdv=(p,n)=>{const q=(p*n)%1;return ez(q/.25)*(1-ez((q-.75)/.25))};
+const DM={
+ice:[4,p=>bed+`<rect x="8" y="106" width="30" height="20" rx="7" fill="#AFA9EC"/><rect x="112" y="96" width="50" height="30" rx="9" fill="#AFA9EC"/>`+hd(24,94)+l([[46,112],[82,114]],20,T)+l([[90,112],[118,86],[154,90]],13,K)+l([[156,88],[158,78]],8,K)+`<g transform="rotate(-42 103 96)"><rect x="90" y="84" width="27" height="17" rx="4" fill="#fff" stroke="${B}" stroke-width="2"/><rect x="94" y="88" width="19" height="9" rx="2" fill="#85B7EB" opacity="${(.5+.5*wv(p*2)).toFixed(2)}"/></g>`],
+ankle:[5,p=>{const a=-1.75+1.15*wv(p*3);return bed+l([[18,113],[112,113]],20,K)+l([[116,111],[116+34*cos(a),111+34*sin(a)]],13,K)}],
+heel:[6,p=>{const k=wv(p*2),h=[88,115],f=[156-34*k,119],a=-1.35*(1-k);return bed+hd(24,110)+l([[46,117],[80,117]],16,T)+l([h,ik(h,f,34.5,34.5),f],11,K)+l([f,[f[0]+12*cos(a),f[1]+12*sin(a)]],7,K)}],
+walk:[5,p=>{const u=p*4+.05,h=[84,78],leg=(q,c)=>{const t=2*PI*q,f=[86+15*cos(t),125-Math.max(0,-sin(t))*8];return l([h,ik(h,f,25.5,25.5),f,[f[0]+9,f[1]+1]],8,c)},hand=(q,c)=>{const x=84-7*cos(2*PI*q);return l([[84,50],[x,65],[x+3,77]],6,c)};return`<path d="M8 134H167" stroke="${T}" stroke-width="4" stroke-dasharray="16 6" stroke-dashoffset="${(p*128%22).toFixed(1)}"/>`+hand(u+.5,D)+leg(u+.5,D)+l([[84,50],[84,75]],15,T)+hd(84,28)+leg(u,K)+hand(u,K)}],
+sq:[8,p=>{const k=ez(p/.12)*(1-ez((p-.85)/.12)),x=57+7*k,y=117-7*k,n=Math.min(10,Math.max(1,Math.ceil((.85-p)/.73*10)));return l([[x,56],[62,122]],17,K)+l([[y,56],[112,122]],17,K)+`<rect x="${(x+14).toFixed(1)}" y="${(36-3*k).toFixed(1)}" width="${(y-x-28).toFixed(1)}" height="${(42+6*k).toFixed(1)}" rx="8" fill="#AFA9EC"/><circle cx="${x}" cy="56" r="14" fill="${K}" stroke="${D}"/><circle cx="${y}" cy="56" r="14" fill="${K}" stroke="${D}"/>`+l([[14,56],[26+8*k,56]],3,B)+l([[20+8*k,50],[27+8*k,56],[20+8*k,62]],3,B)+l([[160,56],[148-8*k,56]],3,B)+l([[154-8*k,50],[147-8*k,56],[154-8*k,62]],3,B)+(p>.12&&p<.85?tx(87,22,n):'')}],
+br:[7,p=>{const k=holdv(p,2),h=[84,116-25*k],f=[128,121];return bed+hd(24,111)+l([[44,117],h],16,T)+l([h,ik(h,f,30,30),f,[139,122]],11,K)}],
+side:[6,p=>{const a=.42*wv(p*2),h=[76,80];return fl()+wall+l([[84,56],[104,66],[144,62]],6,K)+l([[88,80],[89,127]],10,K)+l([[82,56],[82,76]],20,T)+hd(82,31)+l([h,[76-47*sin(a),80+47*cos(a)]],10,K)}],
+hs:[6,p=>{const k=wv(p*2),h=[84-15*k,78+15*k],q=[86-k,50+17*k],f=[86,125];return fl()+l([h,ik(h,f,25.5,25.5),f,[96,126]],10,K)+l([q,[h[0],h[1]-3]],15,T)+hd(q[0]+2,q[1]-22)+l([q,[q[0]+14+8*k,q[1]+12-10*k],[q[0]+20+16*k,q[1]+22-20*k]],6,K)}],
+bal:[6,p=>{const k=ez(p/.15)*(1-ez((p-.88)/.12)),w=1.5*sin(p*30)*k,h=[84+w/2,78],f=[82-14*k,125-18*k];return fl()+wall+l([[86+w,52],[112,62],[132-6*k,56]],6,K)+l([h,[86,102],[86,125],[96,126]],9,D)+l([h,ik(h,f,25.5,25.5),f,[f[0]-2,f[1]+9]],9,K)+l([[84+w,50],[84+w/2,75]],15,T)+hd(84+w*1.3,28)}]};
+const play=id=>{cancelAnimationFrame(raf);const v=document.querySelector('.demo svg');if(!v)return;const[s,f]=DM[id];const still=document.documentElement.hasAttribute('data-reduce-motion')||matchMedia('(prefers-reduced-motion:reduce)').matches;if(still&&!play.go){v.innerHTML=f(.22);return}play.go=0;const t0=performance.now();const g=t=>{if(!v.isConnected)return;v.innerHTML=f(Math.max(0,(t-t0)/1000/s)%1);raf=requestAnimationFrame(g)};raf=requestAnimationFrame(g)};
+
+// ---- العرض ----
+const CK='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l5 5 9-11"/></svg>';
+const Q=['مفيش وجع','إحساس خفيف','وجع واضح','بعرج أو كدمة'];
+const msg=(p,n)=>p==3?['hot','اكشف النهارده. راحة وتلج لحد ما تكشف، ومن غير أي تمارين.']:p==2?n>=4?['hot','رجّعتك لخطوات الراحة النهارده. لو فضل كده يومين، اكشف.']:['','ده وارد في أول 3 أيام. امشي على خطوات الراحة.']:p==1?['',n>=8?'خليك على الخطوات الخفيفة لحد ما الإحساس يروح.':'كويس، امشي على الخطوات زي ما هي.']:['',n>=8?'ممتاز. اعمل خطوات القوة، وماتجريش لسه.':'ممتاز، بس ماتزوّدش عن خطوات النهارده.'];
+const TS=['اضغط المخدة بكل قوتك من غير وجع','اطلع وانزل السلم من غير وجع','10 نص سكوات من غير وجع','امشي بسرعة 20 دقيقة من غير وجع','دوس بصباعك على المكان من غير وجع'];
+function draw(){const n=cur,td=today(),[a,b]=prog(n),p=phase(n),d=day(n),fut=n>td;
+const C=2*PI*44;
+$('hd').innerHTML=`<div class="top"><button type="button" data-a="go" data-n="${n-1}" ${n<=0?'disabled':''} aria-label="اليوم اللي قبله">‹</button><p>${nice(n)}</p><button type="button" data-a="go" data-n="${n+1}" ${n>=Math.max(LAST,td)?'disabled':''} aria-label="اليوم اللي بعده">›</button></div>
+<div class="big"><div><h1>${PH[p]}</h1><p>${n==0?'أول خطوة في خطة الضامة':n>LAST?'بعد الأسبوعين':`اليوم ${n} من ${LAST}`}</p></div><div class="ring" role="img" aria-label="خلصت ${a} من ${b}"><svg viewBox="0 0 104 104"><circle cx="52" cy="52" r="44" fill="none" stroke="#ffffff2e" stroke-width="11"/><circle cx="52" cy="52" r="44" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-dasharray="${a?C*a/b:0} ${C}" ${a?'':'opacity="0"'}/></svg><b>${a==b?CK:a+'/'+b}</b></div></div>
+<div class="bars" aria-hidden="true">${Array.from({length:LAST+1},(_,i)=>{const[x,y]=prog(i);return`<i class="${i==n?'on':''}" style="--h:${Math.round(100*x/y)}%"></i>`}).join('')}</div>${n!=td?`<button type="button" class="back" data-a="go" data-n="${td}">ارجع للنهارده</button>`:''}`;
+$('ask').innerHTML=n==0?`<section><p class="msg">الليلة راحة بس. من غير إطالة ولا مساج ولا دش سخن.</p></section>`:fut?`<section><p class="msg">ده شكل اليوم لو الوجع بيقل. الخطوات بتتغير حسب إجابتك يومها.</p></section>`:`<section><h2>الضامة عاملة إيه ${n==td?'النهارده':'يومها'}؟</h2><div class="q">${Q.map((x,i)=>`<button type="button" data-a="pain" data-n="${i}" aria-pressed="${d.pain===i}">${x}</button>`).join('')}</div>${d.pain!=null?(m=>`<p class="msg ${m[0]}" role="status">${m[1]}</p>`)(msg(d.pain,n)):''}</section>`;
+let g='',h='';for(const x of tasks(n)){const f=F[x.id],c=Math.min(x.c,(d.t||{})[x.id]||0);if(x.g!=g){h+=(g?'</section>':'')+`<section><h2>${x.g}</h2>`;g=x.g}
+h+=`<div class="t ${c==x.c?'ok':''}"><div class="row"><div><b>${f[0]}</b><p class="d">${f[1]}</p></div><div class="ck">${Array.from({length:x.c},(_,i)=>`<button type="button" data-a="tick" data-i="${x.id}" data-n="${i}" aria-pressed="${i<c}" ${fut?'disabled':''} aria-label="${f[0]}${x.c>1?'، مرة '+(i+1):''}">${i<c?CK:x.c>1?i+1:''}</button>`).join('')}</div></div>
+${f[2]||x.id=='ice'?`<div style="display:flex;gap:20px">${f[2]?`<button type="button" class="act" data-a="demo" data-i="${x.id}" aria-expanded="${open==x.id}">${open==x.id?'اقفل الرسمة':x.id=='ice'?'شوف الوضع':'شوف الحركة'}</button>`:''}${x.id=='ice'&&n==td?'<button type="button" class="act" data-a="ice">ابدأ 15 دقيقة</button>':''}</div>`:''}${open==x.id&&f[2]?'<div class="demo"><svg viewBox="0 0 175 140" direction="ltr" aria-hidden="true"></svg></div>':''}</div>`}
+$('list').innerHTML=h+'</section>';
+const m=M0();$('seen').setAttribute('aria-pressed',!!m.seen);$('seen').innerHTML=m.seen?CK:'';if(document.activeElement!=$('note'))$('note').value=m.note||'';$('doc').hidden=n==0;$('st').value=key(0);
+const ts=m.test||{},all=TS.every((_,i)=>ts[i]);$('end').innerHTML=td>=LAST&&n>=LAST?`<section><h2>جاهز للهرولة؟</h2>${TS.map((x,i)=>`<div class="t"><div class="row"><div>${x}</div><div class="ck"><button type="button" data-a="test" data-n="${i}" aria-pressed="${!!ts[i]}" aria-label="${x}">${ts[i]?CK:''}</button></div></div></div>`).join('')}<p class="msg">${all?'ابدأ هرولة 5 دقايق، يوم ويوم. الكورة لسه، ارجعلها بعد ما تجري وتلف وتشوط من غير أي وجع، ويفضل بعد موافقة الدكتور.':'لو أي واحدة لسه بتوجع، كمّل على خطوات القوة أسبوع كمان، واكشف لو ماكشفتش.'}</p></section>`:'';
+if(open)play(F[open][2])}
+const A={go:b=>{cur=Math.max(0,+b.dataset.n);open=null;draw();scrollTo(0,0)},
+pain:b=>{const v=+b.dataset.n,d={...day(cur)};d.pain===v?delete d.pain:d.pain=v;save('days',key(cur),d);draw()},
+tick:b=>{const i=b.dataset.i,n=+b.dataset.n,d={...day(cur)},t={...(d.t||{})},c=t[i]||0;t[i]=n<c?n:n+1;if(!t[i])delete t[i];save('days',key(cur),{...d,t});draw();document.querySelector(`[data-a=tick][data-i=${i}][data-n="${n}"]`)?.focus({preventScroll:true})},
+demo:b=>{open=open==b.dataset.i?null:b.dataset.i;play.go=1;draw()},
+ice:()=>{end=Date.now()+9e5;try{localStorage.setItem('dama-ice',end)}catch{}clock()},
+test:b=>{const m=M0();save('state','main',{...m,test:{...(m.test||{}),[b.dataset.n]:!(m.test||{})[b.dataset.n]}});draw()}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)A[b.dataset.a](b)});
+$('seen').onclick=()=>{const m=M0();save('state','main',{...m,seen:!m.seen});draw()};
+$('st').onchange=()=>{const v=$('st').value;if(!/^\d{4}-\d\d-\d\d$/.test(v))return;save('state','main',{...M0(),start:v});setStart();cur=today();draw();scrollTo(0,0)};
+let nt;$('note').oninput=()=>{clearTimeout(nt);nt=setTimeout(()=>save('state','main',{...M0(),note:$('note').value}),500)};
+$('note').onblur=()=>{clearTimeout(nt);if((M0().note||'')!=$('note').value)save('state','main',{...M0(),note:$('note').value})};
+// ---- تايمر التلج ----
+let end=0,ti;try{end=+localStorage.getItem('dama-ice')||0}catch{}
+const clock=()=>{clearInterval(ti);const f=()=>{const s=Math.ceil((end-Date.now())/1e3);if(!end||s<-3600){$('tm').hidden=true;clearInterval(ti);return}$('tm').hidden=false;$('tl').textContent=s>0?Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'0:00';$('tx').textContent=s>0?s<480&&s>420?'بص على جلدك':'التلج شغال':'خلص، شيل التلج';$('tc').textContent=s>0?'وقّف':'تمام'};f();ti=setInterval(f,500)};
+$('tc').onclick=()=>{end=0;try{localStorage.removeItem('dama-ice')}catch{}clock()};
+let seenDay=today();setInterval(()=>{const t=today();if(t!=seenDay){if(cur==seenDay)cur=t;seenDay=t;draw()}},3e4);
+draw();clock();stat('بيتحفظ على الجهاز ده.');
+(async()=>{try{db=window.claude?.use?await window.claude.use('db'):null}catch{}if(!db)return;const er=()=>{if(!ready)stat('محفوظ على الجهاز ده.')};try{for(const c of['days','state'])db.collection(c).onSnapshot(s=>take(c,s),er)}catch{er()}})();
+}
+</script></body></html>
